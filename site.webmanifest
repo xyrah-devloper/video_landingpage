@@ -1,0 +1,22 @@
+{
+  "name": "Brand Monk Academy — Forward Deployed Engineer (FDE) Course",
+  "short_name": "Brand Monk FDE",
+  "description": "Industry-led 6-month Post Graduate Certificate (PGC) in Forward Deployed Engineering & Applied AI in India.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#19234b",
+  "theme_color": "#19234b",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "https://brandmonkacademy.com/assets/img/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://brandmonkacademy.com/assets/img/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

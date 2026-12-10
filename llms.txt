@@ -1,0 +1,36 @@
+# Brand Monk Academy — Forward Deployed Engineer (FDE) Course in India
+
+> Brand Monk Academy offers an industry-led 6-month Post Graduate Certificate (PGC) in Forward Deployed Engineering (FDE) & Applied AI Solutions in India (Live Online pan-India + Classroom campuses in Coimbatore & Chennai). Learners join a live engineering team from Day 1, build 4–5 real-time production AI projects with a 1:1 Project Manager, lead as a Project Coordinator in Months 4–6, and graduate with both a Post Graduate Certificate and a 6-month experience certificate plus 100% placement assistance.
+
+## Program Snapshot
+- **Program Name:** Post Graduate Certificate (PGC) in Forward Deployed Engineering & Applied AI Solutions
+- **Provider:** Brand Monk Academy (founded 2018; 1L+ learners across all programs; 80,000+ classroom training hours; 4.8/5 Google rating across 750+ reviews; 150+ hiring partners)
+- **Accreditations:** Recognized by NSDC (National Skill Development Corporation), Skill India, Ministry of MSME (Government of India), and MESC
+- **Duration:** 6 Months (24 Weeks)
+- **Next Cohort Start Date:** 3 January 2027
+- **Cohort Size:** Strictly capped at 20 learners per cohort
+- **Delivery Modes:** Live Online across India (Bengaluru, Hyderabad, Pune, Mumbai, Delhi NCR, Noida, Gurugram, Chennai, Coimbatore, Kochi, Madurai, Trichy & worldwide) + In-person campuses in Coimbatore (R.S. Puram) and Chennai (Valasaravakkam)
+- **Mentorship:** AI practitioners from Brandmonk.ai and AI faculty from Bharathiar University + dedicated 1:1 Project Manager
+- **Projects:** Minimum 4–5 real-time production AI projects (LLMs, Enterprise RAG, Agentic AI, MCP, AI Evals, Guardrails, LLMOps & Cloud Deployment)
+- **Tools Policy:** Runs on free tools and freely available AI models (no paid-tool lock-in)
+- **Credentials Awarded:** Post Graduate Certificate (PGC) + 6-Month Experience Certificate
+- **Career Outcomes:** 100% placement assistance, potential direct recruitment at Brand Monk, and for the best performer: a learning stipend + direct recommendation letter from the CEO
+- **Official URL:** https://brandmonkacademy.com/fde-course/
+- **Main Academy Website:** https://brandmonkacademy.com/
+- **Admissions Phone / WhatsApp:** +91 93428 37194
+
+## What Is a Forward Deployed Engineer (FDE)?
+A Forward Deployed Engineer (FDE) is a client-facing software and AI engineer embedded with a business to discover real operational problems, architect and build production AI systems (LLMs, RAG pipelines, AI agents, MCP integrations) inside real enterprise data and security constraints, deploy them reliably, and own measurable adoption and handover.
+
+## 6-Month FDE Curriculum Overview
+1. **Month 1 — Discovery, Problem Framing & Production Python/APIs:** Client discovery workflows, FastAPI/REST, SQL, Git, Linux, Docker, onboarding as a Day 1 team member.
+2. **Month 2 — LLM Engineering, Context Engineering & Enterprise RAG:** Prompt/context architecture, chunking, embeddings, hybrid retrieval, vector databases, citation grounding.
+3. **Month 3 — Agentic AI Systems, Tool Calling & MCP:** Multi-step autonomous agents, Model Context Protocol (MCP), CRM/ERP/database integrations, human-in-the-loop workflows.
+4. **Month 4 — AI Evals, Guardrails, Security & LLMOps (Project Coordinator Role Begins):** Automated evaluation suites, hallucination prevention, latency/cost optimization, RBAC, observability, cloud deployment.
+5. **Month 5 — Live Enterprise Deployment & Client Handover:** Shipping production systems under constraints, stakeholder demos, runbooks, monitoring, and team handover.
+6. **Month 6 — Capstone Delivery, Business Blueprint, AI Hackathon & Placement Sprint:** End-to-end defense, AI hackathons, industry visits, retreats, mock FDE interviews, and placement drives.
+
+## Campuses & Contact
+- **Coimbatore HQ:** 2nd Floor, Door 24, E Venkatasamy Rd, R.S. Puram, Coimbatore, Tamil Nadu 641002
+- **Chennai Campus:** 3rd Floor, Naturals Upstairs, 1, Prakasam Road, Arcot Rd, Near Kesavarthini, Janaki Nagar, Alwartirunagar, Valasaravakkam, Chennai, Tamil Nadu 600087
+- **Phone / WhatsApp:** +91 93428 37194 (Mon–Sat, 9 AM – 8 PM IST)
