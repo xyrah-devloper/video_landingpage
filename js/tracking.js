@@ -72,14 +72,14 @@
 
     window.dataLayer.push({ event: 'generate_lead', lead_id: lead.leadId, background: lead.background || '' });
     if (cfg.ga4Id) {
-      window.gtag('event', 'generate_lead', { send_to: cfg.ga4Id, lead_id: lead.leadId, course: 'FDE PGC' });
+      window.gtag('event', 'generate_lead', { send_to: cfg.ga4Id, lead_id: lead.leadId, course: 'Video Editing Course' });
     }
     if (cfg.googleAdsId && cfg.googleAdsLeadLabel) {
       window.gtag('event', 'conversion', { send_to: cfg.googleAdsId + '/' + cfg.googleAdsLeadLabel, transaction_id: lead.leadId });
     }
     if (window.fbq) {
       // eventID lets the Meta Conversions API (server side) de-duplicate this lead later.
-      window.fbq('track', 'Lead', { content_name: 'FDE PGC', status: 'submitted' }, { eventID: lead.leadId });
+      window.fbq('track', 'Lead', { content_name: 'Video Editing Course', status: 'submitted' }, { eventID: lead.leadId });
     }
   };
 })();
