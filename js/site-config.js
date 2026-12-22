@@ -1,5 +1,5 @@
 /*
- * Brand Monk Academy FDE landing page: settings.
+ * Brand Monk Academy Video editing landing page: settings.
  * Fill these in to switch things on. An empty value means "off".
  */
 window.BMA_CONFIG = {
@@ -8,7 +8,7 @@ window.BMA_CONFIG = {
   // (the folder next to webinar_LP), then paste the Web app URL here
   // (looks like https://script.google.com/macros/s/XXXX/exec).
   // Or any CRM endpoint that accepts a JSON POST and returns HTTP 200.
-  leadEndpoint: '/api/lead',   // saved on our server: fde.brandmonkacademy.com/admin/
+  leadEndpoint: '/api/lead',   // saved on our server: videoediting.brandmonkacademy.com/admin/
 
   // Google Ads account tag (already live on the page).
   googleAdsId: 'AW-18400676556',
@@ -22,7 +22,7 @@ window.BMA_CONFIG = {
   ga4Id: '',
 
   // Meta (Facebook/Instagram) Pixel ID, e.g. '123456789012345'.
-  metaPixelId: '609204671744299',
+  metaPixelId: '',
 
   // WhatsApp number for the thank-you page (country code, digits only).
   whatsappNumber: '919342837194'
