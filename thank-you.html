@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <title>Your Seat Enquiry Is Received | Brand Monk Academy</title>
+  <link rel="icon" type="image/png" href="assets/brand-monk-academy.png"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <script src="js/site-config.js?v=3"></script>
+  <script src="js/tracking.js?v=1"></script>
+  <script src="js/leads.js?v=3"></script>
+  <style>
+    [hidden]{display:none!important}
+    .ty-hero{padding:64px 16px 40px;text-align:center;background:#19234b;color:#fff}
+    .ty-hero h1{font-size:clamp(30px,4.6vw,48px);line-height:1.1;margin:0 auto;max-width:820px;color:#fff}
+    .ty-hero p{color:#dfe5f7;font-size:18px;max-width:640px;margin:16px auto 0}
+    .ty-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:28px}
+    .ty-wa{background:#25D366!important;color:#052E16!important}
+    .ty-community{background:#25D366!important;color:#052E16!important}
+    .ty-batch{color:#fff;font-size:17px;font-weight:600;margin-top:18px}
+    .ty-note{color:#a9a9ac;font-size:14px;margin-top:16px}
+    .ty-back{display:block;text-align:center;margin:34px 0 60px;color:#f59a43;font-weight:700;text-decoration:none}
+  </style>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WD7QKNXB"></script>
+</head>
+<body>
+  <main>
+    <section class="ty-hero">
+      <h1 id="ty-title">Your seat enquiry is received</h1>
+      <p id="ty-sub">A Brand Monk Academy counsellor will contact you on WhatsApp or phone shortly to confirm your batch and share the full fee details.</p>
+      <div class="ty-actions">
+        <a class="wm-btn ty-community" id="ty-community" href="#" target="_blank" rel="noopener noreferrer" hidden>Join our WhatsApp Community</a>
+        <a class="wm-btn ty-wa" id="ty-wa" href="https://wa.me/919342837194" target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp</a>
+      </div>
+      <p class="ty-batch" id="ty-batch" hidden></p>
+      <p class="ty-batch" id="ty-webinar" hidden></p>
+      <p class="ty-note">Mon–Sat, 9 AM – 8 PM IST · +91 93428 37194</p>
+    </section>
+    <a class="ty-back" href="./">← Back to the course page</a>
+  </main>
+
+  <script>
+  (function () {
+    var cfg = window.BMA_CONFIG || {};
+    var wa = 'https://wa.me/' + (cfg.whatsappNumber || '919342837194') + '?text=';
+    var lead = null;
+    try { lead = JSON.parse(sessionStorage.getItem('bma_last_lead') || 'null'); } catch (e) {}
+
+    var msg = 'Hi, please share the syllabus and batch details for the Video Editing Course.';
+    if (lead && lead.name) {
+      var first = String(lead.name).split(/\s+/)[0];
+      document.getElementById('ty-title').textContent = 'Thanks, ' + first + '! Your seat enquiry is received';
+      msg = 'Hi, I am ' + lead.name + '. Please share the syllabus and batch details for the Video Editing Course.';
+    }
+    document.getElementById('ty-wa').href = wa + encodeURIComponent(msg);
+
+    if (lead && lead.leadId && window.BMA && window.BMA.trackLead) window.BMA.trackLead(lead);
+    if (window.BMA && window.BMA.flushPendingLeads) window.BMA.flushPendingLeads();
+
+    // Batch details and WhatsApp community button, edited in /admin.
+    fetch('/api/settings', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
+      if (!s) return;
+      var date = null, parts = [];
+      if (s.batchDate) { date = new Date(s.batchDate + 'T00:00:00'); }
+      var day = s.batchDay || (date && !isNaN(date) ? date.toLocaleDateString('en-IN', { weekday: 'long' }) : '');
+      if (day) parts.push(day);
+      if (date && !isNaN(date)) parts.push(date.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }));
+      if (s.batchTime) parts.push(s.batchTime);
+      if (parts.length) { var b = document.getElementById('ty-batch'); b.textContent = 'Next batch: ' + parts.join(' · '); b.hidden = false; }
+      var wd = s.webinarDate ? new Date(s.webinarDate + 'T00:00:00') : null, wp = [];
+      var wday = s.webinarDay || (wd && !isNaN(wd) ? wd.toLocaleDateString('en-IN', { weekday: 'long' }) : '');
+      if (wday) wp.push(wday);
+      if (wd && !isNaN(wd)) wp.push(wd.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }));
+      if (s.webinarTime) wp.push(s.webinarTime);
+      if (wp.length) { var w = document.getElementById('ty-webinar'); w.textContent = 'Free live webinar: ' + wp.join(' · '); w.hidden = false; }
+      if (s.communityUrl) {
+        var c = document.getElementById('ty-community');
+        c.href = s.communityUrl; c.textContent = s.communityLabel || 'Join our WhatsApp Community'; c.hidden = false;
+      }
+    }).catch(function () {});
+  })();
+  </script>
+</body>
+</html>
