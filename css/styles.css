@@ -1691,7 +1691,7 @@ dialog.bma-register::backdrop{background:rgba(15,23,42,.6);backdrop-filter:blur(
 .hero-badges{display:flex;justify-content:space-evenly;align-items:flex-start;padding-top:6px}
 .hb-pos{position:static!important;transform:none!important}
 .hb{animation:none!important}
-.hero-stage .mentor-hero{height:84%!important;bottom:0}
+.hero-stage .mentor-hero{height:90%!important;bottom:0;left:50%!important;right:auto!important;transform:translateX(-50%)!important}
 
 /* Tool badges: left and right side of him, gently beating */
 .hero-badges{position:absolute!important;inset:0!important;display:block!important;padding:0!important;animation:none!important;height:auto!important;top:0!important;left:0!important;right:0!important;bottom:0!important}
