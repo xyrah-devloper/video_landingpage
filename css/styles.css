@@ -1058,6 +1058,8 @@ dialog.bma-dialog::backdrop{background:rgba(255,255,255,.78);backdrop-filter:blu
   display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 22%;
   background: var(--navy);
 }
+/* Kishore's photo is a tall full-body cut-out: shift it up so the face lines up with the others */
+#bu-experts img.bu-expert_photo[src*="kishore-marimuthu"] { object-position: center 36%; }
 #bu-experts .bu-expert_body { padding: 18px 20px 22px; }
 #bu-experts .bu-expert_name { margin: 0; font-size: 1.3rem; line-height: 1.2; }
 #bu-experts .bu-expert_role { margin: 6px 0 0; color: #c2410c; font-size: .95rem; line-height: 1.4; }
@@ -1295,6 +1297,14 @@ dialog.bma-dialog::backdrop{background:rgba(255,255,255,.78);backdrop-filter:blu
 .we-foot{text-align:center;color:#c2410c;font-weight:700;font-size:clamp(16px,1.8vw,19px);margin:36px 0 0}
 @media (max-width:1000px){.we-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:640px){.we-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.we-meta h3{font-size:14px}.we-meta{padding:12px 12px 14px}.we-num{font-size:12px}}
+/* Mobile only: show cards in number order 01-05, with 05 centred on its own row */
+@media (max-width:640px){
+ .we-grid > li:nth-child(1){order:1}
+ .we-grid > li:nth-child(3){order:2}
+ .we-grid > li:nth-child(4){order:3}
+ .we-grid > li:nth-child(5){order:4}
+ .we-grid > li:nth-child(2){order:5;grid-column:1 / -1;justify-self:center;width:calc(50% - 6px)}
+}
 @media (max-width:359px){.we-grid{gap:10px}.we-meta h3{font-size:13px}}
 
 /* ===== Bigger header bar and logo ===== */
@@ -1374,6 +1384,21 @@ body{background:#ffffff fixed!important;color:#0f172a}
 /* Logo theme: company logos are dark wordmarks, so give each one a light chip */
 .logo-chip{background:#ffffff!important;border-radius:12px;padding:8px 16px!important;border:0!important}
 .logo-chip .logo-name{color:#1b1d26!important}
+/* Company band: navy section, orange heading, larger white logo tiles with the company name under each logo */
+.lg-logos{background:#1e3677;border-top:1px solid rgba(255,255,255,.12);border-bottom:1px solid rgba(255,255,255,.12);padding:44px 0 46px}
+.lg-logos .marquee{padding:4px 0}
+.lg-logos .logo-chip{min-width:170px;max-width:200px;height:auto;min-height:0;margin-right:16px;padding:8px 12px!important;flex-direction:column;justify-content:center;gap:4px;border-radius:4px!important;border:0!important;background:#ffffff!important;box-shadow:none}
+.lg-logos .logo-chip:has(.logo-name) img{max-width:120px;height:34px}
+.lg-logos .logo-chip .logo-name{display:block;font-size:12.5px;line-height:1.2;color:#1b1d26!important;text-align:center;white-space:normal}
+.lg-logos .logo-chip.logo-text .logo-name{font-size:16px;color:#0f172a!important}
+@media (max-width:600px){
+ .lg-logos{padding:26px 0 28px}
+ .lg-logos .logo-chip{min-width:132px;max-width:150px;margin-right:10px;padding:6px 8px!important;gap:3px}
+ .lg-logos .logo-chip:has(.logo-name) img{max-width:92px;height:26px}
+ .lg-logos .logo-chip .logo-name{font-size:10.5px}
+ .lg-logos .logo-chip.logo-text .logo-name{font-size:13px}
+}
+
 /* Reference palette: highlighted headline text uses lighter violet-to-pink so it stays readable on the dark background */
 .wm-grad-text,.lg-hero h1 .wm-grad-text,.wm-why .why-panel .wm-grad-text{background-image:linear-gradient(90deg,#f59e0b,#ea580c)!important}
 
@@ -1637,10 +1662,23 @@ dialog.bma-register::backdrop{background:rgba(15,23,42,.6);backdrop-filter:blur(
 .hero-side .hl-card{text-align:left!important;justify-content:flex-start}
 .hero-side .hl-txt{text-align:left!important;align-items:flex-start!important}
 .hero-side .hl-lbl,.hero-side .hl-val{text-align:left!important}
-.hero-side .hl-card{justify-content:center!important}
+.hero-side .hl-card{justify-content:flex-start!important;align-items:center!important;padding:18px 20px!important}
+.hero-side .hl-ico{flex:0 0 56px}
+.hero-side .hl-txt{flex:1 1 auto;min-width:0}
+/* Mobile sticky bar: "Register For Free Webinar" blinks */
+@keyframes sticky-blink{0%,100%{opacity:1}50%{opacity:.25}}
+@media (max-width:767px){
+ .sticky-cta .sticky-cta-btn{animation:sticky-blink 1s ease-in-out infinite;font-size:16px;background:linear-gradient(90deg,#f59e0b,#ea580c)!important;color:#ffffff!important;border:0!important;text-transform:none;letter-spacing:0}
+}
+@media (prefers-reduced-motion:reduce){.sticky-cta .sticky-cta-btn{animation:none}}
 .hero-side .hl-txt{align-items:flex-start!important;text-align:left!important}
 .hero-side .lg-hero-hook{font-size:clamp(28px,2.5vw,40px);line-height:1.18;max-width:680px;margin-left:auto!important;margin-right:auto!important;text-wrap:balance}
 .hero-side .lg-hero-hook{text-align:left!important;margin-left:0!important;margin-right:auto!important;max-width:680px;text-wrap:wrap}
+/* Mobile only: centre the hero headline */
+@media (max-width:600px){
+ .lg-hero h1.lg-hero-hook,.hero-side .lg-hero-hook{text-align:center!important;margin-left:auto!important;margin-right:auto!important;margin-bottom:0!important}
+ .hero-side .lg-subhead.hero-lead{margin-top:0!important;margin-bottom:28px!important}
+}
 
 /* Hero photo: new mentor image, centred */
 .lg-photo .mentor-hero{display:block;margin:0 auto;width:min(100%,420px);height:auto;max-height:620px;object-fit:contain}
@@ -1713,6 +1751,8 @@ dialog.bma-register::backdrop{background:rgba(15,23,42,.6);backdrop-filter:blur(
 .hb-wide img{width:auto!important;height:40px!important;display:block}
 .hb.hb-wide img{width:150px!important;height:auto!important;max-width:none!important}
 .hb.hb-wide{display:block!important;width:auto!important;height:auto!important}
+/* CapCut: logo only, no wordmark */
+.hb.hb-wide img.hb-icon{width:64px!important;height:64px!important;max-width:none!important;border-radius:12px}
 
 /* Mobile hero order: headline, description, hero image, then the date/time/language/mode cards */
 @media (max-width:600px){
@@ -1735,6 +1775,15 @@ dialog.bma-register::backdrop{background:rgba(15,23,42,.6);backdrop-filter:blur(
 /* Mobile hero: pull the image up so it sits close under the description sentence (the stage box has empty space above the figure) */
 @media (max-width:600px){
  .lg-copy > .lg-photo{margin-top:-80px!important}
+}
+
+/* Accreditations block: centred on mobile only (desktop unchanged) */
+@media (max-width:600px){
+  .lg-hero .lg-trust.lg-trust-accred{width:100%!important;max-width:100%!important;align-self:stretch!important;justify-self:stretch!important;margin-left:0!important;margin-right:0!important;justify-items:center!important;text-align:center!important}
+  .lg-hero .lg-trust.lg-trust-accred > li{width:100%!important;max-width:100%!important;justify-self:stretch!important;margin-left:0!important;margin-right:0!important;grid-column:1 / -1!important}
+  .lg-hero .lg-trust.lg-trust-accred li.lg-accred-label{display:block!important;text-align:center!important;justify-self:stretch}
+  .lg-hero .lg-trust.lg-trust-accred li.lg-accred{display:flex!important;flex-direction:row!important;flex-wrap:wrap;justify-content:center!important;align-items:center!important;text-align:center!important;gap:14px!important}
+  .lg-hero .lg-trust.lg-trust-accred li.lg-accred img{margin-left:auto!important;margin-right:auto!important}
 }
 
 /* Mobile hero: the empty CTA spacer adds a gap between the stats and the accreditations; hide it */
