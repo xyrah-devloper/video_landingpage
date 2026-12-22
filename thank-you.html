@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="robots" content="noindex, nofollow"/>
+  <title>You're Registered | Agentic AI Webinar | Brand Monk Academy</title>
+  <link rel="icon" type="image/png" href="assets/brand-monk-academy.png"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <script src="js/site-config.js?v=3"></script>
+  <script src="js/tracking.js?v=1"></script>
+  <script src="js/leads.js?v=3"></script>
+  <style>
+    [hidden]{display:none!important}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px 16px;background:radial-gradient(900px 420px at 50% -10%,rgba(236,59,135,.25),transparent 60%),radial-gradient(700px 380px at 90% 10%,rgba(245,154,67,.22),transparent 60%),linear-gradient(160deg,#19234b,#0d1330);color:#fff;font-family:'Inter',system-ui,Segoe UI,Arial,sans-serif}
+    .ty{width:100%;max-width:620px;text-align:center}
+    .ty-check{width:68px;height:68px;margin:0 auto;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#f59a43,#ec3b87);box-shadow:0 14px 36px -10px rgba(236,59,135,.6)}
+    .ty-check svg{width:34px;height:34px}
+    .ty h1{font:700 clamp(32px,5.4vw,52px)/1.1 'Space Grotesk',system-ui,sans-serif;margin:22px 0 0;color:#fff}
+    .ty-tag{margin:14px 0 0;font:700 clamp(18px,2.6vw,22px)/1.3 'Space Grotesk',system-ui,sans-serif;color:#f59a43}
+    .ty-line{margin:14px 0 0;color:#d6dcf2;font-size:17px;line-height:1.55}
+    .ty-webinar{margin:26px auto 0;padding:20px 18px;border-radius:16px;border:1px solid rgba(245,154,67,.7);background:linear-gradient(135deg,rgba(245,154,67,.2),rgba(236,59,135,.16));box-shadow:0 20px 50px -20px rgba(245,154,67,.6)}
+    .ty-webinar-label{display:inline-block;background:#f59a43;color:#19234b;font:700 12px/1 'Space Grotesk',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:8px 10px;border-radius:6px}
+    .ty-webinar-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}
+    .ty-chip{white-space:nowrap;font:700 clamp(16px,2.6vw,21px)/1.2 'Space Grotesk',system-ui,sans-serif;color:#fff;padding:12px 16px;background:rgba(255,255,255,.1);border-radius:10px}
+    .ty-community{display:inline-flex;align-items:center;justify-content:center;width:100%;max-width:380px;margin-top:28px;padding:17px 26px;border-radius:12px;background:#25D366;color:#052E16;font:700 18px/1.2 'Space Grotesk',system-ui,sans-serif;text-decoration:none;box-shadow:0 16px 36px -14px rgba(37,211,102,.7);transition:transform .15s ease}
+    .ty-community:hover{transform:translateY(-2px)}
+    .ty-note{margin:26px 0 0;color:#f4e3d3;font-size:18px;font-weight:600}
+    @media (max-width:600px){.ty-webinar-chip,.ty-chip{font-size:15px}}
+  </style>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WD7QKNXB"></script>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '609204671744299');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=609204671744299&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
+  <main class="ty">
+    <div class="ty-check" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#19234b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+    </div>
+    <h1>You're Registered!</h1>
+    <p class="ty-tag">Welcome to Your AI Journey.</p>
+    <p class="ty-line">Your seat for the FREE AI webinar has been reserved.</p>
+
+    <div class="ty-webinar" id="ty-webinar" hidden></div>
+
+    <p class="ty-line">Join our official WhatsApp community to receive your webinar joining link, reminders and session updates.</p>
+    <a class="ty-community" id="ty-community" href="#" target="_blank" rel="noopener noreferrer" hidden>Join WhatsApp Community</a>
+    <p class="ty-note">See you at the live webinar!</p>
+  </main>
+
+  <script>
+  (function () {
+    var lead = null;
+    try { lead = JSON.parse(sessionStorage.getItem('bma_last_lead') || 'null'); } catch (e) {}
+    if (lead && lead.leadId && window.BMA && window.BMA.trackLead) window.BMA.trackLead(lead);
+    if (window.BMA && window.BMA.flushPendingLeads) window.BMA.flushPendingLeads();
+
+    // Webinar slot and WhatsApp community link, edited in /admin.
+    fetch('/api/settings', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (s) {
+      if (!s) return;
+      var wd = s.webinarDate ? new Date(s.webinarDate + 'T00:00:00') : null, wp = [];
+      var wday = s.webinarDay || (wd && !isNaN(wd) ? wd.toLocaleDateString('en-IN', { weekday: 'long' }) : '');
+      if (wday) wp.push(wday);
+      if (wd && !isNaN(wd)) wp.push(wd.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' }));
+      if (s.webinarTime) wp.push(s.webinarTime);
+      if (wp.length) {
+        var w = document.getElementById('ty-webinar');
+        var label = document.createElement('span'); label.className = 'ty-webinar-label'; label.textContent = 'Live webinar';
+        var chips = document.createElement('div'); chips.className = 'ty-webinar-chips';
+        wp.forEach(function (p) { var c = document.createElement('span'); c.className = 'ty-chip'; c.textContent = p; chips.appendChild(c); });
+        w.appendChild(label); w.appendChild(chips); w.hidden = false;
+      }
+      if (s.communityUrl) {
+        var c = document.getElementById('ty-community');
+        c.href = s.communityUrl; c.hidden = false;
+      }
+    }).catch(function () {});
+  })();
+  </script>
+</body>
+</html>

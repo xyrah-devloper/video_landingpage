@@ -1,7 +1,7 @@
 {
-  "name": "Brand Monk Academy — Video Editing Course",
-  "short_name": "Brand Monk Video",
-  "description": "AI integrated professional video editing course: 12 weeks, live online and in Coimbatore & Chennai.",
+  "name": "Brand Monk Academy — Forward Deployed Engineer (FDE) Course",
+  "short_name": "Brand Monk FDE",
+  "description": "Industry-led 6-month Post Graduate Certificate (PGC) in Forward Deployed Engineering & Applied AI in India.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#19234b",
